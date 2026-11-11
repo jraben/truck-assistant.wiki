@@ -1,0 +1,1 @@
+Truck Assistant is an independent DIY project, MIT licensed. It is **not affiliated with, endorsed by or supported by Slate Auto**. Product names belong to their owners. · [Source on GitHub](https://github.com/jraben/truck-assistant) · [Report an issue](https://github.com/jraben/truck-assistant/issues)
